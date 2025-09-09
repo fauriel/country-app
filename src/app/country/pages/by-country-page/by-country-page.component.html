@@ -1,0 +1,11 @@
+<app-search-input  placeholder="Buscar por Capital"  (value)="query.set($event)" />
+
+
+<app-contry-list [countries]="countryResource.value() ?? []"
+[errorMessage]="countryResource.error()"
+[isEmpty]="countryResource.value()?.length === 0"
+[loading]="countryResource.isLoading()"
+/>
+
+
+
